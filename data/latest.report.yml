@@ -2,12 +2,12 @@ about:
   description: "The official CLI and Python client for the Hugging Face Hub."
   license: Apache-2.0
   homepage: https://huggingface.co/docs/huggingface_hub
-  head: 8f38158
+  head: 092dc1e
   archived: false
   latestVersion: "v2.5.0"
   latestRelease: "v2.5.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T21:19:44Z
+  collectedAt: 2026-12-04T00:54:02Z
 timeline:
   created: 2020-12-22
   lastCommit: 2026-12-02
@@ -15,83 +15,83 @@ timeline:
   lastRelease: 2026-11-26
   lastPrerelease: 
 popularity:
-  star: 4100
+  star: 4102
   watcher: 78
-  fork: 1379
+  fork: 1382
   release: 200
   contributor: 467
-  pullRequest: 3520
+  pullRequest: 3524
   issue: 1845
 language:
-  Python: 5161186
+  Python: 5166178
   Shell: 18355
   PowerShell: 16415
   Makefile: 967
-totalBytes: 5196923
+totalBytes: 5201915
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 1
-    mergedPR: 96
+    mergedPR: 92
     openPR: 19
     closedIssue: 58
-    openIssue: 13
-    commit: 97
+    openIssue: 12
+    commit: 98
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 4
-    mergedPR: 174
-    openPR: 21
-    closedIssue: 122
-    openIssue: 14
-    commit: 171
+    mergedPR: 168
+    openPR: 22
+    closedIssue: 120
+    openIssue: 13
+    commit: 172
   last90d:
-    since: 2026-09-03
-    release: 11
-    mergedPR: 307
-    openPR: 29
-    closedIssue: 175
-    openIssue: 18
-    commit: 311
+    since: 2026-09-05
+    release: 10
+    mergedPR: 306
+    openPR: 30
+    closedIssue: 174
+    openIssue: 17
+    commit: 312
   last180d:
-    since: 2026-06-05
-    release: 26
-    mergedPR: 533
-    openPR: 36
+    since: 2026-06-07
+    release: 25
+    mergedPR: 534
+    openPR: 37
     closedIssue: 296
-    openIssue: 22
-    commit: 534
+    openIssue: 21
+    commit: 535
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 60
     mergedPR: 955
-    openPR: 44
+    openPR: 45
     closedIssue: 443
-    openIssue: 50
-    commit: 956
+    openIssue: 47
+    commit: 957
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 100
     mergedPR: 1397
-    openPR: 47
-    closedIssue: 780
-    openIssue: 71
-    commit: 1381
+    openPR: 48
+    closedIssue: 779
+    openIssue: 70
+    commit: 1378
 total:
   release: 200
-  mergedPR: 2801
-  openPR: 47
-  closedIssue: 1737
-  openIssue: 108
-  commit: 3014
+  mergedPR: 2802
+  openPR: 48
+  closedIssue: 1738
+  openIssue: 107
+  commit: 3015
 ---
 path: /home/runner/.x-repo/github.com/huggingface/huggingface_hub
-collectedAt: 2026-12-02T21:19:54Z
+collectedAt: 2026-12-04T00:54:08Z
 loc:
   Python:
-    code: 103940
-    comments: 6996
-    blanks: 15112
+    code: 104036
+    comments: 6998
+    blanks: 15120
     files: 274
   Yaml:
     code: 3651
@@ -125,8 +125,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 13018
-    blanks: 6626
+    comments: 13030
+    blanks: 6632
     files: 80
   Text:
     code: 0
@@ -134,9 +134,9 @@ loc:
     blanks: 0
     files: 1
 total:
-  code: 110802
-  comments: 20659
-  blanks: 22325
+  code: 110908
+  comments: 20673
+  blanks: 22339
   files: 374
 ---
 date: "2026-11-30"
