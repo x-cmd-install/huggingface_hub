@@ -14,11 +14,11 @@ x install huggingface_hub
 
 ## Code insight
 
-Total: **109,186** lines of code across **292** files in the top 5 languages.
+Total: **109,398** lines of code across **292** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 104,584 | 7,027 | 15,195 | 275 |
+| Python | 104,796 | 7,039 | 15,219 | 275 |
 | Yaml | 3,651 | 7 | 4 | 14 |
 | Sh | 476 | 37 | 70 | 1 |
 | PowerShell | 364 | 55 | 78 | 1 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.6.0` (2026-12-04)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-08
 
 ## Popularity
 
-- **Stars**: 4,109 · **Forks**: 1,387 · **Open issues**: 1,848 · **Contributors**: 467
+- **Stars**: 4,115 · **Forks**: 1,388 · **Open issues**: 1,850 · **Contributors**: 469
 
 ## Totals (cumulative)
 
-- **Releases**: 201 · **Merged PRs**: 2810 · **Open PRs**: 42 · **Closed issues**: 1742 · **Open issues**: 106 · **Commits**: 3023
+- **Releases**: 201 · **Merged PRs**: 2822 · **Open PRs**: 40 · **Closed issues**: 1748 · **Open issues**: 102 · **Commits**: 3035
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 96 | 14 | 60 | 11 | 106 |
-| last60d | 2026-10-07 | 5 | 165 | 16 | 113 | 13 | 180 |
-| 90d | 2026-09-07 | 11 | 309 | 24 | 176 | 16 | 320 |
-| last180d | 2026-06-09 | 26 | 535 | 31 | 297 | 20 | 543 |
-| 360d | 2025-12-11 | 60 | 958 | 39 | 443 | 46 | 965 |
-| last720d | 2024-12-16 | 100 | 1404 | 42 | 783 | 69 | 1386 |
+| 30d | 2026-11-08 | 2 | 106 | 11 | 63 | 8 | 115 |
+| last60d | 2026-10-09 | 4 | 173 | 14 | 112 | 10 | 170 |
+| 90d | 2026-09-09 | 11 | 301 | 22 | 181 | 12 | 300 |
+| last180d | 2026-06-11 | 26 | 533 | 29 | 302 | 16 | 536 |
+| 360d | 2025-12-13 | 59 | 967 | 37 | 447 | 42 | 967 |
+| last720d | 2024-12-18 | 100 | 1414 | 40 | 788 | 65 | 1397 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for huggingface_hub lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:10:27Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:45:49Z._
