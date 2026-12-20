@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,154 · **Forks**: 1,414 · **Open issues**: 1,863 · **Contributors**: 472
+- **Stars**: 4,156 · **Forks**: 1,417 · **Open issues**: 1,866 · **Contributors**: 472
 
 ## Totals (cumulative)
 
-- **Releases**: 203 · **Merged PRs**: 2868 · **Open PRs**: 47 · **Closed issues**: 1761 · **Open issues**: 102 · **Commits**: 3081
+- **Releases**: 203 · **Merged PRs**: 2868 · **Open PRs**: 51 · **Closed issues**: 1761 · **Open issues**: 105 · **Commits**: 3081
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 4 | 115 | 17 | 50 | 10 | 133 |
-| last60d | 2026-10-20 | 6 | 190 | 20 | 97 | 12 | 200 |
-| 90d | 2026-09-20 | 11 | 306 | 28 | 168 | 14 | 312 |
-| last180d | 2026-06-22 | 26 | 551 | 36 | 302 | 17 | 555 |
-| 360d | 2025-12-24 | 61 | 1001 | 44 | 453 | 42 | 1011 |
-| last720d | 2024-12-29 | 100 | 1459 | 47 | 795 | 66 | 1441 |
+| 30d | 2026-11-20 | 4 | 109 | 20 | 49 | 12 | 133 |
+| last60d | 2026-10-21 | 6 | 189 | 24 | 95 | 15 | 200 |
+| 90d | 2026-09-21 | 11 | 299 | 32 | 167 | 16 | 312 |
+| last180d | 2026-06-23 | 26 | 548 | 40 | 301 | 20 | 555 |
+| 360d | 2025-12-25 | 61 | 1001 | 48 | 453 | 45 | 1011 |
+| last720d | 2024-12-30 | 100 | 1458 | 51 | 794 | 69 | 1441 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for huggingface_hub lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:52:56Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:42:09Z._
